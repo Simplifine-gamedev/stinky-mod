@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "stinkymod",
+  "version": "${version}",
+  "name": "Stinky Mod",
+  "description": "Get stinky if you don't bathe! Watch your stink meter, see green odor particles, and attract flies!",
+  "authors": ["Orca"],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/stinkymod/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.stinkymod.StinkyMod"],
+    "client": ["com.stinkymod.StinkyModClient"]
+  },
+  "mixins": ["stinkymod.mixins.json"],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

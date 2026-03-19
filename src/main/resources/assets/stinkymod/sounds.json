@@ -1,0 +1,18 @@
+{
+  "flies": {
+    "subtitle": "Flies buzzing",
+    "sounds": [{ "name": "stinkymod:flies", "stream": false }]
+  },
+  "flies2": {
+    "subtitle": "Flies buzzing",
+    "sounds": [{ "name": "stinkymod:flies2", "stream": false }]
+  },
+  "fart1": {
+    "subtitle": "Fart",
+    "sounds": [{ "name": "stinkymod:fart1", "stream": false }]
+  },
+  "fart2": {
+    "subtitle": "Fart",
+    "sounds": [{ "name": "stinkymod:fart2", "stream": false }]
+  }
+}
